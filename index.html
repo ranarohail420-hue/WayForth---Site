@@ -432,9 +432,9 @@ const TEL_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCo
  const PK=[row('wa',WA,WA_SVG,'WhatsApp','Chat now')];
  const USR=[row('wa',WA_US,WA_SVG,'WhatsApp',US[0]),row('','tel:'+US[1],TEL_SVG,'Call or text',US[0])];
  const fill=()=>{const c=current;
-   if(c==='build'){K.textContent='WAYFORTH BUILD · PAKISTAN';L.innerHTML=PK.join('')+mail+cb;}
+   if(c==='build'){K.textContent='WAYFORTH BUILD';L.innerHTML=PK.join('')+mail+cb;}
    else if(c==='trucking'||c==='media'){K.textContent=(c==='media'?'WAYFORTH MEDIA':'WAYFORTH TRUCKING')+' · UNITED STATES';L.innerHTML=USR.join('')+mail+cb;}
-   else{K.textContent='WAYFORTH · HOW CAN WE HELP?';L.innerHTML=mail+row('wa',WA,WA_SVG,'WhatsApp · Build (Pakistan)','Chat now')+row('wa',WA_US,WA_SVG,'WhatsApp · Trucking & Media (US)',US[0])+cb;}};
+   else{K.textContent='WAYFORTH · HOW CAN WE HELP?';L.innerHTML=mail+row('wa',WA,WA_SVG,'WhatsApp · Build','Chat now')+row('wa',WA_US,WA_SVG,'WhatsApp · Trucking & Media (US)',US[0])+cb;}};
  const set=o=>{box.classList.toggle('open',o);pan.hidden=!o;btn.setAttribute('aria-expanded',o);if(o){fill();box.classList.add('tipoff');}};
  btn.addEventListener('click',e=>{e.stopPropagation();set(pan.hidden);});
  L.addEventListener('click',e=>{if(e.target.closest('[data-cb]')){set(false);openSupport();}else if(e.target.closest('a'))set(false);});
@@ -453,7 +453,7 @@ function openContact(){
   const tiles=us?[
      `<a class="ct-t" href="tel:${US[1]}"><span class="ct-i">${TEL_SVG}</span><small>US LINE</small><b>${US[0]}</b><em>CALL →</em></a>`,
      `<a class="ct-t wa" href="${WA_US}" target="_blank" rel="noopener"><span class="ct-i">${WA_SVG}</span><small>WHATSAPP</small><b>${US[0]}</b><em>OPEN →</em></a>`,mailT]
-   :current==='home'?[mailT,`<a class="ct-t wa" href="${WA}" target="_blank" rel="noopener"><span class="ct-i">${WA_SVG}</span><small>PAKISTAN · BUILD</small><b>Chat now</b><em>WHATSAPP →</em></a>`,`<a class="ct-t" href="tel:${US[1]}"><span class="ct-i">${TEL_SVG}</span><small>USA · TRUCKING &amp; MEDIA</small><b>${US[0]}</b><em>CALL →</em></a>`]
+   :current==='home'?[mailT,`<a class="ct-t wa" href="${WA}" target="_blank" rel="noopener"><span class="ct-i">${WA_SVG}</span><small>WAYFORTH BUILD</small><b>Chat now</b><em>WHATSAPP →</em></a>`,`<a class="ct-t" href="tel:${US[1]}"><span class="ct-i">${TEL_SVG}</span><small>USA · TRUCKING &amp; MEDIA</small><b>${US[0]}</b><em>CALL →</em></a>`]
    :[`<a class="ct-t wa" href="${WA}" target="_blank" rel="noopener"><span class="ct-i">${WA_SVG}</span><small>WHATSAPP</small><b>Chat now</b><em>OPEN →</em></a>`,mailT];
   openDlg(`<span class="ct-glow" aria-hidden="true"></span><button class="ct-x" type="button" data-close aria-label="Close">×</button>
    <span class="ct-k">${us?(current==='media'?'WAYFORTH MEDIA · UNITED STATES':'WAYFORTH TRUCKING · UNITED STATES'):'WAYFORTH'}</span><h3 id="ovTitle">Contact Us</h3>
@@ -461,7 +461,7 @@ function openContact(){
    <div class="ct-tiles">${tiles.join('')}</div>`,'contact');
 }
 function supportForm(){return `<form id="inq" data-label="Support callback request" data-kind="support" novalidate><input class="wf-hp" name="wf_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div class="row2"><label>Full name<input id="f-name" name="fullName" autocomplete="name" required></label><label>Phone number to call back<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="${current==='trucking'||current==='media'?'(410) 555-0123':'03XX-XXXXXXX'}" required></label></div>
+    <div class="row2"><label>Full name<input id="f-name" name="fullName" autocomplete="name" required></label><label>Phone number to call back<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="${current==='trucking'||current==='media'?'(410) 555-0123':'Your phone number'}" required></label></div>
     <label>Email (optional)<input id="f-email" name="email" type="email" autocomplete="email"></label>
     <label>How can we help?<textarea id="f-notes" name="notes" placeholder="Order, delivery, quote or anything else"></textarea></label>
     <div class="status" id="f-status" role="status"></div>
@@ -471,7 +471,7 @@ function openSupport(){
   if(current==='build'){openDlg(`<div class="sp-ph" style="background-image:url('bs-commercial.webp')"><span>We'll call<br>you back.</span></div><div class="sp-r"><button class="sp-x" type="button" data-close aria-label="Close">×</button><span class="sp-k">WAYFORTH BUILD · SUPPORT</span><h3 id="ovTitle">Support</h3><p>Leave your name and number and the WAYFORTH team will call you back.</p>${supportForm()}</div>`,'split');bindForm();return;}
   openDlg(`<h3 id="ovTitle">Support</h3><p>Leave your name and number and the WAYFORTH team will call you back. Tell us briefly what you need help with.</p>
    <form id="inq" data-label="Support callback request" data-kind="support" novalidate><input class="wf-hp" name="wf_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div class="row2"><label>Full name<input id="f-name" name="fullName" autocomplete="name" required></label><label>Phone number to call back<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="${current==='trucking'||current==='media'?'(410) 555-0123':'03XX-XXXXXXX'}" required></label></div>
+    <div class="row2"><label>Full name<input id="f-name" name="fullName" autocomplete="name" required></label><label>Phone number to call back<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="${current==='trucking'||current==='media'?'(410) 555-0123':'Your phone number'}" required></label></div>
     <label>Email (optional)<input id="f-email" name="email" type="email" autocomplete="email"></label>
     <label>How can we help?<textarea id="f-notes" name="notes" placeholder="Order, delivery, quote, shipment or anything else"></textarea></label>
     <div class="status" id="f-status" role="status"></div>
