@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#030a18">
-<link rel="icon" href="/favicon.ico?v=61" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/wf-icon-192.png?v=61"><link rel="apple-touch-icon" href="/wf-apple-touch.png?v=61"><meta name="theme-color" content="#080c18"><title>WAYFORTH BUILD — Lahore | Build Your Dream</title>
+<link rel="icon" href="/favicon.ico?v=62" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/wf-icon-192.png?v=62"><link rel="apple-touch-icon" href="/wf-apple-touch.png?v=62"><meta name="theme-color" content="#080c18"><title>WAYFORTH BUILD | Build Your Dream</title>
 <style>
 :root{--gold:#f0c77a;--gold-strong:#ffc95f;--blue:#55b8ff;--navy:#041020;--muted:#b2c0d4;--panel:#061326;--line:rgba(240,199,122,.42)}
 *{box-sizing:border-box}
@@ -88,9 +88,9 @@ nav{display:flex;gap:clamp(0px,.2vw,4px);align-items:center}nav button{color:#d5
 @media(max-width:620px){.materials-top{flex-direction:column;align-items:stretch}.materials-top-left{width:100%}.materials-brand .logo-copy{display:flex}.materials-nav{max-width:none;width:100%;justify-content:flex-start}.materials-nav button{flex:1 1 auto}.materials-content{padding-top:18px}.materials-intro h1{font-size:clamp(28px,8.4vw,38px)}}
 
 .wf-consent{margin:8px 0 0;font-size:11.5px;line-height:1.45;opacity:.72}.wf-consent a{color:inherit;text-decoration:underline}</style>
-<link rel="stylesheet" href="wf-header.css?v=61">
+<link rel="stylesheet" href="wf-header.css?v=62">
 <style>html,body{overflow-x:hidden}.top-wfh{position:sticky;top:0;z-index:60;width:100vw;margin-left:calc(50% - 50vw);margin-right:0}.top-wfh .wfh-nav button{color:#eef2f9!important;background:none!important;border:0!important;border-radius:0!important;padding:6px 0!important;letter-spacing:.01em!important}</style>
-<script src="wf-guide.js?v=61"></script>
+<script src="wf-guide.js?v=62"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Manrope:wght@400;500;700&display=swap">
 <style>/* WAYFORTH Build Showroom V45 — full-height panels + circle reveal */
 body.bsr-on main{display:none!important}
@@ -183,7 +183,7 @@ body.bsr-on main{display:none!important}
       <button class="pnl comm" data-k="comm" aria-label="Commercial"><img src="bs-commercial.webp" alt="Commercial towers"><span class="c"><h2>COMMERCIAL</h2>
         <span class="chips"><i>Apartments</i><i>Malls &amp; Plazas</i><i>Townhouses</i></span><span class="cta">CHOOSE PROJECT →</span></span><span class="bar"></span><span class="sw"></span></button>
     </div>
-    <div class="q"><small>WAYFORTH Build · Lahore</small><b>What are you <em>building?</em></b></div>
+    <div class="q"><small>WAYFORTH Build</small><b>What are you <em>building?</em></b></div>
   </section>
   <section class="bs-opts" id="bs-opts" aria-live="polite">
     <div class="row" id="bs-row"></div>
@@ -197,7 +197,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hdr=()=>{const h=document.querySelector('.top-wfh');return h?Math.round(h.getBoundingClientRect().height):64};
 const setH=()=>bsr.style.setProperty('--hh',hdr()+'px');setH();addEventListener('resize',setH);
 requestAnimationFrame(()=>requestAnimationFrame(()=>land.classList.add('in')));
-const D={res:{tint:'242,184,75',kind:'Residential',kick:'Residential · Lahore',title:'Choose your plot size',items:[
+const D={res:{tint:'242,184,75',kind:'Residential',kick:'Residential',title:'Choose your plot size',items:[
    ['5 Marla','5 Marla','bs-5-marla.webp','Compact family home, smart use of every foot.'],
    ['10 Marla','10 Marla','bs-10-marla.webp','The most popular family home size.'],
    ['11 Marla','11 Marla','bs-11-marla.webp','Extra living space on a wider plot.'],
@@ -347,7 +347,7 @@ window.wfBuildOpen=(kind,option)=>{if(window.wfmOpen)window.wfmOpen(kind,option)
 </style>
 <section id="wfm" class="tray-off" role="dialog" aria-modal="true" aria-label="Choose materials">
   <div class="media" id="wfm-media"><div class="cut" id="wfm-cut"><img id="wfm-cutimg" alt="" decoding="async"></div></div>
-  <div class="bar"><button class="back" id="wfm-back" type="button" aria-label="Change plot size"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="proj"><b>WAYFORTH BUILD · LAHORE</b><span id="wfm-proj">Residential project</span></span></div>
+  <div class="bar"><button class="back" id="wfm-back" type="button" aria-label="Change plot size"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="proj"><b>WAYFORTH BUILD</b><span id="wfm-proj">Residential project</span></span></div>
   <section class="info" aria-live="polite"><div class="anim out" id="wfm-anim">
     <div class="idx"><b id="wfm-ix">01</b><i></i><span>/ 06</span></div>
     <span class="k" id="wfm-brand"></span><h2 id="wfm-name"></h2><p id="wfm-desc"></p><ul class="spec" id="wfm-spec"></ul>

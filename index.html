@@ -287,7 +287,7 @@ body:not(.in-page) .wfc-tip{display:none}
   <canvas class="fxall" id="fxall" aria-hidden="true"></canvas>
   <button class="w" data-open="build" aria-label="Build — construction and materials">
     <img class="seg" src="wf-home-scene-hd.webp" alt="" draggable="false">
-    <span class="copy"><span class="eyebrow t-gold">Construction Material · Lahore</span><h2>BUILD</h2>
+    <span class="copy"><span class="eyebrow t-gold">Construction Material</span><h2>BUILD</h2>
       <p>Residential plots from 5 marla to 2 kanal, plus commercial bulk orders. Pick your materials and get one clear quote.</p>
       <span class="go gold-bg">EXPLORE BUILD →</span></span><span class="bar gold-bg"></span>
   </button>
@@ -447,7 +447,7 @@ const TEL_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCo
 function openContact(){
   if(current==='build'){
     const tiles=[`<a class="ct-t wa" href="${WA}" target="_blank" rel="noopener"><span class="ct-i">${WA_SVG}</span><small>WHATSAPP</small><b>Chat now</b><em>OPEN →</em></a>`,`<a class="ct-t" href="mailto:${MAIL}"><span class="ct-i">${MAIL_SVG}</span><small>EMAIL</small><b>Email us</b><span class="ct-a">${MAIL}</span><em>WRITE →</em></a>`,`<button class="ct-t" type="button" data-cbt><span class="ct-i">↺</span><small>CALL BACK</small><b>Request a call back</b><em>LEAVE YOUR NUMBER →</em></button>`];
-    openDlg(`<div class="sp-ph" style="background-image:url('bs-commercial.webp')"><span>Let's<br>build.</span></div><div class="sp-r"><button class="sp-x" type="button" data-close aria-label="Close">×</button><span class="sp-k">WAYFORTH BUILD · LAHORE</span><h3 id="ovTitle">Contact Us</h3><p>Chat with us on WhatsApp, email our support team or ask us to call you back.</p><div class="ct-tiles">${tiles.join('')}</div></div>`,'split');return;}
+    openDlg(`<div class="sp-ph" style="background-image:url('bs-commercial.webp')"><span>Let's<br>build.</span></div><div class="sp-r"><button class="sp-x" type="button" data-close aria-label="Close">×</button><span class="sp-k">WAYFORTH BUILD</span><h3 id="ovTitle">Contact Us</h3><p>Chat with us on WhatsApp, email our support team or ask us to call you back.</p><div class="ct-tiles">${tiles.join('')}</div></div>`,'split');return;}
   const us=current==='trucking'||current==='media';
   const mailT=`<a class="ct-t" href="mailto:${MAIL}"><span class="ct-i">${MAIL_SVG}</span><small>EMAIL</small><b>Email us</b><span class="ct-a">${MAIL}</span><em>WRITE →</em></a>`;
   const tiles=us?[
@@ -479,16 +479,16 @@ function openSupport(){
   bindForm();
 }
 const ABOUT={
-  build:['About WAYFORTH Build','We are based in Lahore and work directly with vendors the market already trusts. We build trust first, then your dream home or your commercial project. The owners are directly involved in every job.','Our managing partners personally handle every client, so the work ethic, the trust and the relationship stay with you for the long term, through ongoing supply and a professional partnership.'],
+  build:['About WAYFORTH Build','We work directly with vendors the market already trusts. We build trust first, then your dream home or your commercial project. The owners are directly involved in every job.','Our managing partners personally handle every client, so the work ethic, the trust and the relationship stay with you for the long term, through ongoing supply and a professional partnership.'],
   trucking:['About WAYFORTH Trucking','We offer truck dispatching, car shipping and boat shipping, and we help you move your load. Support is available 24/7 with real agents, never a bot.','Pickup and delivery are covered end to end, so there are no surprises. With that level of support we build long-term relationships that go a long way, just like our trucks and loads.'],
-  home:['About WAYFORTH','WAYFORTH brings construction materials in Lahore, trucking across the United States and creator media together under one company.','The owners are directly involved, and every client gets dependable work, honest communication and a relationship built to last.']};
+  home:['About WAYFORTH','WAYFORTH brings construction materials, trucking across the United States and creator media together under one company.','The owners are directly involved, and every client gets dependable work, honest communication and a relationship built to last.']};
 function openAbout(){
   if(current==='build'){const [h,a,b]=ABOUT.build;
-    openDlg(`<div class="sp-ph" style="background-image:url('bs-home.webp')"></div><div class="sp-r ab-cream"><button class="sp-x" type="button" data-close aria-label="Close">×</button><span class="sp-k">WAYFORTH BUILD · LAHORE</span><h3 id="ovTitle">${h}</h3><p>${a}</p><p>${b}</p><div class="ab-pts"><span>Trusted vendors<small>DIRECT FROM THE MARKET</small></span><span>Trust first<small>THEN YOUR BUILD</small></span><span>Owners involved<small>IN EVERY PROJECT</small></span></div></div>`,'split about-b');return;}
+    openDlg(`<div class="sp-ph" style="background-image:url('bs-home.webp')"></div><div class="sp-r ab-cream"><button class="sp-x" type="button" data-close aria-label="Close">×</button><span class="sp-k">WAYFORTH BUILD</span><h3 id="ovTitle">${h}</h3><p>${a}</p><p>${b}</p><div class="ab-pts"><span>Trusted vendors<small>DIRECT FROM THE MARKET</small></span><span>Trust first<small>THEN YOUR BUILD</small></span><span>Owners involved<small>IN EVERY PROJECT</small></span></div></div>`,'split about-b');return;}
   if(current==='trucking'){const [h,a,b]=ABOUT.trucking;
     openDlg(`<span class="ab-beam" aria-hidden="true"></span><span class="ab-lamp" aria-hidden="true"></span><div class="ab-plaque"><span class="ab-k">WAYFORTH</span><h3 id="ovTitle">${h}</h3><p>${a}</p><p>${b}</p><div class="ab-who"><span>24/7<small>REAL AGENTS</small></span><span>USA<small>COAST TO COAST</small></span></div></div><span class="ab-ped" aria-hidden="true"></span><button class="ab-x" type="button" data-close>CLOSE</button>`,'about');return;}
   openDlg(`<span class="vp-beam l" aria-hidden="true"></span><span class="vp-beam r" aria-hidden="true"></span><span class="vp-lamp l" aria-hidden="true"></span><span class="vp-lamp r" aria-hidden="true"></span>
-   <div class="vp-card"><span class="vp-k">WAYFORTH</span><h3 id="ovTitle">About WAYFORTH</h3><p>Construction materials in Lahore, trucking across the United States and creator media in the USA and UAE — one company, run personally by its founders.</p><p>Every client gets dependable work, honest communication and a relationship built to last.</p>
+   <div class="vp-card"><span class="vp-k">WAYFORTH</span><h3 id="ovTitle">About WAYFORTH</h3><p>Construction materials, trucking across the United States and creator media in the USA and UAE — one company, run personally by its founders.</p><p>Every client gets dependable work, honest communication and a relationship built to last.</p>
    <div class="vp-fd"><span><b>Rohail Azam</b><i>CO-FOUNDER</i><a class="vp-em" href="mailto:Rohail@wayforth.ltd">Rohail@wayforth.ltd</a></span></div></div><button class="ab-x" type="button" data-close>CLOSE</button>`,'vip');
 }
 function openAux(name){
